@@ -12,6 +12,11 @@ An entry for the [The Funniest Thing Your Washing Machine Would Say](https://mak
 
 One short first-person line from the machine: smug, 58 characters, no throat-clearing. The lint trap is its own body, the coin is its find, and the rent is due.
 
+## Verified
+
+- `/output/entry.txt`: 58 characters, 58 bytes, UTF-8, inside the gate's 1–280 character range
+- `node main.ts` writes the line byte-identical on every run
+
 ## How it works
 
 `main.ts` (Node 22, no network, no environment, deterministic) writes the line to `/output/entry.txt`, exactly as written, no extra text.
